@@ -1,6 +1,6 @@
 [versions]
 androidx-activity = "1.13.0"
-compose-rules = "0.6.8"
+compose-rules = "0.6.10"
 detekt = "2.0.0-alpha.6"
 dokka = "2.3.1"
 kotlinx-coroutines = "1.11.0"
